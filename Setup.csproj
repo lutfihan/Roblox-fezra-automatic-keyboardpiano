@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>FezraKeyboardPianoSetup</RootNamespace>
+    <AssemblyName>FezraKeyboardPianoSetup</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Program.cs" />
+    <Compile Remove="NativeInput.cs" />
+    <Compile Remove="PianoSheetParser.cs" />
+    <Compile Remove="SongLibrary.cs" />
+    <Compile Remove="SongPersistence.cs" />
+    <Compile Remove="GlobalKeyboardHook.cs" />
+    <Compile Remove="MidiPlayer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="bin\Release\net9.0-windows\win-x64\publish\FezraKeyboardPiano.exe" Link="FezraKeyboardPiano.exe" />
+  </ItemGroup>
+
+</Project>

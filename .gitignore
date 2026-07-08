@@ -1,0 +1,23 @@
+# Visual Studio Build Folders
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# MonoGame/Silk.NET build artifacts
+.vs/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Custom local user data
+custom_songs.json
